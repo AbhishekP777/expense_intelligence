@@ -2,7 +2,7 @@
 
 An end-to-end, interactive personal finance dashboard that goes beyond simple expense tracking. This project implements a full data pipeline, Machine Learning forecasting, and dynamic prescriptive financial advice using a modular, enterprise-style architecture.
 
-**[🔴 Live Demo: View the Dashboard Here]** *(Replace this text with your actual Streamlit Cloud URL!)*
+**[🔴 Live Demo: View the Dashboard Here]** https://expenseintelligence-kgg3rhmplm69npmzychg6m.streamlit.app/
 
 ---
 
